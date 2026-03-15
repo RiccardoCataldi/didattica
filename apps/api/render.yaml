@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: didattica-api
+    env: docker
+    region: oregon
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: FIREBASE_CREDENTIALS
+        sync: false
+    buildCommand: docker build -t didattica-api .
+    startCommand: docker run -p 8000:8000 didattica-api

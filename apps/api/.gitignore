@@ -1,0 +1,8 @@
+.env
+didattica.json
+# Pycache
+*.pyc
+__pycache__/
+*.py[cod]
+
+entrypoint.sh
